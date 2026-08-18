@@ -34,11 +34,10 @@ npm run dev
 ## Deploy
 
 Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds and
-publishes to https://rsamuels1.github.io/episode/
+publishes to https://tv.dykedb.org
 
-The account-level custom domain also serves the same build at
-http://transcareconsulting.com/episode/ — both resolve, the github.io URL is
-canonical.
+The custom domain is pinned by `public/CNAME`, which Vite copies into `dist/`
+on every build. Deleting that file would drop the domain on the next deploy.
 
 The build reads `VITE_TMDB_TOKEN` from repository secrets.
 
