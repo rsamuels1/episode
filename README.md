@@ -36,6 +36,10 @@ npm run dev
 Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds and
 publishes to https://rsamuels1.github.io/episode/
 
+The account-level custom domain also serves the same build at
+http://transcareconsulting.com/episode/ — both resolve, the github.io URL is
+canonical.
+
 The build reads `VITE_TMDB_TOKEN` from repository secrets.
 
 ## Status
